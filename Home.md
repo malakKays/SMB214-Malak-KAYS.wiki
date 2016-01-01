@@ -15,8 +15,10 @@ it is a standard for encoding messages in XML that invoke functions in other app
 
 It enables applications to call functions from other applications, running on any hardware platform, regardless of different operating systems or programming languages.
 
-###REST web services
+##REST web services
 REST is the acronym for REpresentational State Transfer. It is not a protocol or format, unlike SOAP, HTTP, or CPR, but it is an architectural style, and an approach to communications that is often used in the development of Web services.
 
 REST is inspired by the strong web architecture based on HTTP, but it is not only dependent on the web and can use protocols other than HTTP.
+
+
 
