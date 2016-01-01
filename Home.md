@@ -20,5 +20,17 @@ REST is the acronym for REpresentational State Transfer. It is not a protocol or
 
 REST is inspired by the strong web architecture based on HTTP, but it is not only dependent on the web and can use protocols other than HTTP.
 
+## REST utilization
+REST is used in the development of the applications that are:
+* **Resource Oriented Architecture (ROA)**
+this is a style of software architecture and programming paradigm, for designing and developing software in the form of resources. These resources are software components: discrete pieces of code or data structures.
+
+
+* **Data Oriented Architecture (DOA)**
+they are software solutions for information and data management. The two primary functions of these systems are acquisition and presentation of information.
+Information acquisition is typically performed using data entry forms or via interfacing with external data sources.
+
+##REST characteristics
+
 
 
