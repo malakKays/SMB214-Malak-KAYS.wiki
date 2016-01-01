@@ -56,13 +56,35 @@ Roy Fielding documented REST based on the principles that emerged as the Web evo
 * Hypermedia as the engine of application state (abbreviated HATEOAS).
 
 
-##Identification of resources.
-##Manipulation of resources through representations.
-##Self-descriptive messages.
-##Hypermedia as the engine of application state (abbreviated HATEOAS).
+##Identification of resources
+Every designer of a Restful service must answer the question: What constitutes the resources of the system? Ideally, any concept within the system that has a representation should be exposed as a resource.
 
+in REST resources are supposed to be accessed with self-descriptive messages (e.g. HTTP methods) that have well-defined semantics.
+
+It is important to note that a resource is not a 'storage object' but is, instead, conceptual entity. Resources represent some identified item that can be accessed - nothing more. The identifier (URI) is passed from the client to the server where it is resolved into a resource that is returned from the server to the client. Just how the server uses the identifier to 'construct' the resource is of no real importance to the client.
+
+
+##Manipulation of resources through representations
+If resources support multiple representations, they can produce responses in different data formats. In HTTP, clients specify their preferred formats in Accept-* headers for content negotiation. By conforming to HTTP, RESTful Web services
+can support multiple types of response (MIME) formats, just like the Web does, which makes it easy to comply with this principle. 
+
+Many RESTful Web services support at least two response formats (typically XML and JSON).
+
+
+##Self-descriptive messages
+Each client request and server response is a message and REST-ful applications expect each message to the self-descriptive. That means each message contains all the information necessary to complete the task. Other ways to describe this type of message is "stateless" or "context-free." Each message passed between client and server can have a body (or 'entity body') and metadata.
+
+RESTful applications also operate on the notion of a constrained set of message types that are fully understood by both client and server, which are the HTTP methods, four of them are widely used: GET, POST, PUT and DELETE.
+
+##Hypermedia as the engine of application state (abbreviated HATEOAS)
+Sharing representations by sending self-descriptive messages to identified resources changes the state of the application. For example, successfully POSTing a representation of a new "user record" to the server will change the state of the application by growing the list of users by one. Requesting a list of users (via GET) can return the new state of the application. Both POSTs and GETs are accomplished via hypermedia links.
+
+In an HTML browser, GETs are accomplished by clicking on anchor tags that have an attribute ("href") which contains a resource URI. POSTs are handled by pressing the "Submit" button within a form tag that has a URI attribute ("action"). Note that the anchor and form elements were sent by the server to the client as part of the representation of the requested resource. In this way, a REST-ful application enables the server to inform the client of the possible ways to change the state of the application via hypermedia.
 
 #REST web service Architecture
+The building blocks of the Web are called resources. A resource is anything that can be named as a target of hypertext (e.g., a file, a script, a collection of resources). In response to a request for a resource, the client receives a
+representation of that resource, which may have a different format than the resource owned by the server. Resources are manipulated via messages that have standard meanings; on the Web, these messages are the HTTP methods.
+
 
 ##Resources
 * **Resources definition**
