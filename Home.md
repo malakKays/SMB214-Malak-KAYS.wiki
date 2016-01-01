@@ -52,6 +52,29 @@ Implementations are decoupled from the services they provide, which encourages i
 
 ##REST web service elements
 ###Resources
+* **Resources definition**
+REST architecture treats every content as a resource. These resources can be text files, html pages, images, videos or dynamic business data. REST Server simply provides access to resources and REST client accesses and modifies the resources. 
+
+Here each resource is identified by URIs/ global IDs. REST uses various representations to represent a resource where text, JSON, XML. XML and JSON are the most popular representations of resources.
+
+A resource in REST is similar Object in Object Oriented Programming or similar to Entity in a Database. Once a resource is identified then its representation is to be decided using a standard format so that server can send the resource in above said format and client can understand the same format.
+
+* **Good resources representation**
+REST does not impose any restriction on the format of a resource representation. A client can ask for JSON representation where as another client may ask for XML representation of same resource to the server and so on. It is responsibility of the REST server to pass the client the resource in the format that client understands.
+
+these points are important to be considered while designing a representation format of a resource in a RESTful web services:
+
+**Understand-ability**: Both Server and Client should be able to understand and utilize the representation format of the resource.
+
+**Completeness**: Format should be able to represent a resource completely. For example, a resource can contain another resource. Format should be able to represent simple as well as complex structures of resources.
+
+**Linkablity**: A resource can have a linkage to another resource, a format should be able to handles such situations.
+
+**URIs contains nouns not verbs**: these nouns are the resource's names.
+
+However, at present most of the web services are representing resources using either XML or JSON format. There are plenty of libraries and tools available to understand, parse, and modfiy XML and JSON data.
+
 
 ###Methods
+REST web services are services accessible via the network, so they are based on HTTP. In REST 
 ###Representation
