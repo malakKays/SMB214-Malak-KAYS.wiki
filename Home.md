@@ -51,3 +51,7 @@ Implementations are decoupled from the services they provide, which encourages i
  A RESTful web service exposes a set of resources that identify the targets of the interaction with its clients. Resources are identified by URIs, which provide a global addressing space for resource and service discovery
 
 ##REST web service elements
+###Resources
+
+###Methods
+###Representation
