@@ -31,6 +31,23 @@ they are software solutions for information and data management. The two primary
 Information acquisition is typically performed using data entry forms or via interfacing with external data sources.
 
 ##REST characteristics
+###Stateless
+Each request sent to the server must contain all the information about its status and is treated, independently of all other requests,and cannot take advantage of any stored context on the server.Session state is therefore kept entirely on the client.
 
+This constraint induces the properties of:
 
+* **Visibility** is improved because a monitoring system does not have to look beyond a single request datum in order to determine the full nature of the request.
 
+* **Reliability** is improved because it eases the task of recovering from partial failures.
+
+* **Scalability** is improved because not having to store state between requests, allows the server component to quickly free resources, and further simplifies implementation, because the server doesn't have to manage resource usage across requests.
+
+###Uniform interface
+The central feature that distinguishes the REST architectural style from other network-based styles is its emphasis on a uniform interface between components. By applying the software engineering principle of generality to the component interface, the overall system architecture is simplified and the visibility of interactions is improved. 
+
+Implementations are decoupled from the services they provide, which encourages independent evolvability. The trade-off, though, is that a uniform interface degrades efficiency, since information is transferred in a standardized form rather than one which is specific to an application's needs. The REST interface is designed to be efficient for large-grain hypermedia data transfer, optimizing for the common case of the Web, but resulting in an interface that is not optimal for other forms of architectural interaction.
+
+###Resource identification through URI
+ A RESTful web service exposes a set of resources that identify the targets of the interaction with its clients. Resources are identified by URIs, which provide a global addressing space for resource and service discovery
+
+##REST web service elements
