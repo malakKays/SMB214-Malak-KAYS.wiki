@@ -1,4 +1,4 @@
-*Introduction
+#Introduction
 Web services provide a standard means of inter-operating between different software applications, running on a variety of platforms and/or frameworks. This document is intended to provide a brief definition of a Web service, and explain the REST web services.
 
 #Web services
