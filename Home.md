@@ -122,6 +122,7 @@ representation of that resource, which may have a different format than the reso
 
 ##Resources
 * **Resources definition**
+
 REST architecture treats every content as a resource. These resources can be text files, html pages, images, videos or dynamic business data. REST Server simply provides access to resources and REST client accesses and modifies the resources. 
 
 Here each resource is identified by URIs/ global IDs. REST uses various representations to represent a resource where text, JSON, XML. XML and JSON are the most popular representations of resources.
@@ -129,6 +130,7 @@ Here each resource is identified by URIs/ global IDs. REST uses various represen
 A resource in REST is similar Object in Object Oriented Programming or similar to Entity in a Database. Once a resource is identified then its representation is to be decided using a standard format so that server can send the resource in above said format and client can understand the same format.
 
 * **Good resources representation**
+
 REST does not impose any restriction on the format of a resource representation. A client can ask for JSON representation where as another client may ask for XML representation of same resource to the server and so on. It is responsibility of the REST server to pass the client the resource in the format that client understands.
 
 these points are important to be considered while designing a representation format of a resource in a RESTful web services:
