@@ -121,7 +121,7 @@ representation of that resource, which may have a different format than the reso
 
 
 ##Resources
-* **Resources definition**
+###Resources definition
 
 REST architecture treats every content as a resource. These resources can be text files, html pages, images, videos or dynamic business data. REST Server simply provides access to resources and REST client accesses and modifies the resources. 
 
@@ -129,7 +129,7 @@ Here each resource is identified by URIs/ global IDs. REST uses various represen
 
 A resource in REST is similar Object in Object Oriented Programming or similar to Entity in a Database. Once a resource is identified then its representation is to be decided using a standard format so that server can send the resource in above said format and client can understand the same format.
 
-* **Good resources representation**
+###Good resources representation
 
 REST does not impose any restriction on the format of a resource representation. A client can ask for JSON representation where as another client may ask for XML representation of same resource to the server and so on. It is responsibility of the REST server to pass the client the resource in the format that client understands.
 
@@ -217,5 +217,38 @@ The JAX-RS specification has set an annotation to expose a Java class as a web s
 ##Jersey
 Jersey is a reference implementation of JAX-RS 2.0 by Oracle, in RESTful Web Services. And integrated into Glassfish Java EE implementation (6.7).
 
+#RESTful security
+As RESTful web services work with HTTP URLs Paths, so it is very important to safeguard a RESTful web service in the same manner as a website is be secured. 
+
+Following are the best practices to be followed while designing a RESTful web service:
+
+* **Validation**: Validate all inputs on the server. Protect your server against SQL or NoSQL injection attacks.
+
+* **Session based authentication**: Use session based authentication to authenticate a user whenever a request is made to a Web Service method.
+
+* **No sensitive data in URL**: Never use username, password or session token in URL , these values should be passed to Web Service via POST method.
+
+* **Restriction on Method execution**: Allow restricted use of methods like GET, POST, DELETE. GET method should not be able to delete data.
+
+* **Validate Malformed XML/JSON**: Check for well formed input passed to a web service method.
+
+* **Throw generic Error Messages**: A web service method should use HTTP error messages like 403 to show access forbidden etc.
+
 #REST vs. SOAP
+If someone asked a question today “Why would anyone choose SOAP or REST?”, the response is: it depends on what you need.
+##Why REST?
+* **REST is much simpler**: Since REST uses standard HTTP it is much simpler in just about ever way. Creating clients, developing APIs, the documentation is much easier to understand.
+
+* **REST permits multiple format of data**: REST permits many different data formats where as SOAP only permits XML.It allows better support for browser clients due to it’s support for JSON.
+
+* **REST has better performance and scalability**: It reads can be cached, SOAP based reads cannot be cached.
+
+##Why SOAP?
+* **WS-Security**: While SOAP WS-Security which adds some enterprise security features. Supports identity through intermediaries, not just point to point (SSL) as REST. It also provides a standard implementation of data integrity and data privacy.
+
+* **WS-AtomicTransaction**: Need ACID Transactions over a service, you’re going to need SOAP. While REST supports transactions, it isn’t as comprehensive and isn’t ACID compliant. Fortunately ACID transactions almost never make sense over the internet. REST is limited by HTTP itself which can’t provide two-phase commit across distributed transactional resources, but SOAP can.
+
+* **WS-ReliableMessaging**: REST doesn’t have a standard messaging system and expects clients to deal with communication failures by retrying. SOAP has successful/retry logic built in and provides end-to-end reliability even through SOAP intermediaries.
+
 #Conclusion
+The decision of which protocol to use SOAP or REST may already be made. Extremely few Web services, such as Amazon, support both. The focus of the decision often centers on which Web service best meets the needs, rather than which protocol to use.
