@@ -45,10 +45,10 @@ The REST architectural style is commonly applied to the design of APIs for moder
 # REST characteristics
 Upon analysis, Fielding recognized that the Web’s scalability was governed by a set of key constraints. He and others set out to improve the Web’s implementation with a pragmatic approach: uniformly satisfy all of the constraints so that the Web could continue to expand.
 
-The constraints, which Fielding grouped into six categories and collectively referred to as the Web’s architectural style, are:
+The constraints, which Fielding grouped into five categories and collectively referred to as the Web’s architectural style, are:
 
 ##Stateless
-Each request sent to the server must contain all the information about its status and is treated, independently of all other requests,and cannot take advantage of any stored context on the server.Session state is therefore kept entirely on the client.
+Each request sent to the server must contain all the information about its status, and is treated independently of all other requests,and cannot take advantage of any stored context on the server.Session state is therefore kept entirely on the client.
 
 This constraint induces the properties of:
 
